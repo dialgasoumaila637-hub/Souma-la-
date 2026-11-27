@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kiki Social</string>
+    <string name="tagline">Connectez, partagez, vibrez en direct.</string>
+    <string name="sign_in_with_google">Continuer avec Google</string>
+    <string name="nav_feed">Accueil</string>
+    <string name="nav_friends">Amis</string>
+    <string name="nav_videos">Vidéos</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profil</string>
+    <string name="dark_mode_label">Mode sombre</string>
+</resources>

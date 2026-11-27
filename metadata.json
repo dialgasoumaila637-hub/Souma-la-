@@ -1,0 +1,6 @@
+{
+  "name": "Kiki Social",
+  "description": "Application mobile de réseau social KIKI SOCIAL avec fil d'actualité, amis, vidéos courtes, stories 24h, messagerie temps réel, notifications, paramètres et tableau de bord administrateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
